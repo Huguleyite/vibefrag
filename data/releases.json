@@ -1,10 +1,332 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-08",
     "note": "Seeded with verified 2025–2026 releases. Weekly pipeline will prepend new entries automatically.",
-    "version": "5.2"
+    "version": "5.3"
   },
   "releases": [
+    {
+      "id": "burberry-her-wisteria-2026",
+      "name": "Her Wisteria",
+      "house": "Burberry",
+      "released": "2026",
+      "category": "F",
+      "family": "Floral Fruity Musk",
+      "notes": {
+        "top": [
+          "Blackberry",
+          "Blueberry"
+        ],
+        "middle": [
+          "Jasmine",
+          "Wisteria"
+        ],
+        "base": [
+          "Cotton Musk"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Burberry-Her-Wisteria-26777.html"
+    },
+    {
+      "id": "riiffs-lunar-blush-2026",
+      "name": "Lunar Blush",
+      "house": "Riiffs",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Floral Gourmand",
+      "notes": {
+        "top": [
+          "Dragon Fruit",
+          "Raspberry Cream",
+          "White Grapefruit",
+          "Blackberry",
+          "Peruvian Pink Pepper"
+        ],
+        "middle": [
+          "Pink Peony",
+          "Rose Petals",
+          "Magnolia",
+          "Rhubarb"
+        ],
+        "base": [
+          "Vanilla Absolute",
+          "Milk",
+          "White Musk"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/lunar-blush-riiffs/"
+    },
+    {
+      "id": "riiffs-lunar-pulse-2026",
+      "name": "Lunar Pulse",
+      "house": "Riiffs",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Woody",
+      "notes": {
+        "top": [
+          "Guava Berry",
+          "Pomelo",
+          "Bergamot",
+          "Pineapple",
+          "Pear"
+        ],
+        "middle": [
+          "Cardamom",
+          "Timur Pepper",
+          "Cedarwood"
+        ],
+        "base": [
+          "Akigalawood",
+          "Musk",
+          "Iso E Super"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/lunar-pulse-riiffs/"
+    },
+    {
+      "id": "arabiyat-prestige-bois-blanc-2026",
+      "name": "Bois Blanc",
+      "house": "Arabiyat Prestige",
+      "released": "2026-07",
+      "category": "U",
+      "family": "Woody Mineral Fresh",
+      "notes": {
+        "top": [
+          "Grapefruit",
+          "Elemi",
+          "Pink Pepper"
+        ],
+        "middle": [
+          "Amberwood",
+          "Violet",
+          "Lily of the Valley"
+        ],
+        "base": [
+          "Ambergris",
+          "Patchouli"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Bois-Blanc-By-Arabiyat-Prestige-Trees-Under-Snow-26799.html"
+    },
+    {
+      "id": "jean-couturier-neroli-nectar-2026",
+      "name": "Neroli Nectar",
+      "house": "Jean Couturier",
+      "released": "2026",
+      "category": "U",
+      "family": "Floral Citrus",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Pink Pepper",
+          "Orange Blossom"
+        ],
+        "middle": [
+          "Neroli",
+          "Turkish Rose"
+        ],
+        "base": [
+          "Cedarwood"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Jean-Couturier-Neroli-Nectar-26800.html"
+    },
+    {
+      "id": "lee-morning-rose-2026",
+      "name": "Morning Rose",
+      "house": "Lee",
+      "released": "2026",
+      "category": "F",
+      "family": "Floral Green",
+      "notes": {
+        "top": [
+          "Ginger",
+          "Green Notes"
+        ],
+        "middle": [
+          "Rose",
+          "Lily of the Valley",
+          "Vanilla"
+        ],
+        "base": [
+          "Sandalwood",
+          "Musk",
+          "Tonka Bean"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/LEE-Fragrances-Since-1889-Presents-Morning-Rose-Vanilla-Dusk-and-Urban-Black-26801.html"
+    },
+    {
+      "id": "lee-vanilla-dusk-2026",
+      "name": "Vanilla Dusk",
+      "house": "Lee",
+      "released": "2026",
+      "category": "F",
+      "family": "Fruity Gourmand",
+      "notes": {
+        "top": [
+          "Red Fruits"
+        ],
+        "middle": [
+          "Orange Blossom"
+        ],
+        "base": [
+          "Smoke",
+          "Vanilla",
+          "Gourmand Accord"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/LEE-Fragrances-Since-1889-Presents-Morning-Rose-Vanilla-Dusk-and-Urban-Black-26801.html"
+    },
+    {
+      "id": "lee-urban-black-2026",
+      "name": "Urban Black",
+      "house": "Lee",
+      "released": "2026",
+      "category": "M",
+      "family": "Spicy Leather Amber",
+      "notes": {
+        "top": [
+          "Ginger"
+        ],
+        "middle": [
+          "Cardamom",
+          "Davana",
+          "Iris"
+        ],
+        "base": [
+          "Leather",
+          "Vanilla",
+          "Amber",
+          "Tonka Bean"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/LEE-Fragrances-Since-1889-Presents-Morning-Rose-Vanilla-Dusk-and-Urban-Black-26801.html"
+    },
+    {
+      "id": "acute-pinehappy-2026",
+      "name": "PineHappy",
+      "house": "Acute",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Gourmand",
+      "notes": {
+        "top": [
+          "Amaretto",
+          "Pineapple",
+          "Cookie",
+          "Caramel",
+          "Lemon"
+        ],
+        "middle": [
+          "Tuberose",
+          "Vanilla",
+          "Cedarwood",
+          "Gourmand Accord"
+        ],
+        "base": [
+          "Peru Balsam",
+          "Musk",
+          "Tonka Bean",
+          "Java Vetiver"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Acute-Presents-Three-Debut-Fragrances-26805.html"
+    },
+    {
+      "id": "acute-plumtastic-2026",
+      "name": "PlumTastic",
+      "house": "Acute",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Gourmand",
+      "notes": {
+        "top": [
+          "Cherry",
+          "Plum",
+          "Fig Leaf",
+          "Scotch Tape"
+        ],
+        "middle": [
+          "Fig Milk",
+          "Plum",
+          "Brown Sugar"
+        ],
+        "base": [
+          "Sandalwood",
+          "Tonka Bean",
+          "Vanilla"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Acute-Presents-Three-Debut-Fragrances-26805.html"
+    },
+    {
+      "id": "acute-tea-amo-2026",
+      "name": "Tea Amo",
+      "house": "Acute",
+      "released": "2026",
+      "category": "U",
+      "family": "Tea Smoky Leather",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Earl Grey Tea",
+          "Black Currant"
+        ],
+        "middle": [
+          "Tobacco",
+          "Leather",
+          "Honey",
+          "Smoke"
+        ],
+        "base": [
+          "Cedarwood",
+          "Oakmoss",
+          "Vanilla",
+          "Patchouli"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Acute-Presents-Three-Debut-Fragrances-26805.html"
+    },
+    {
+      "id": "de-gabor-astroberry-2026",
+      "name": "Astroberry",
+      "house": "De Gabor",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Gourmand Amber",
+      "notes": {
+        "top": [
+          "Violet Leaf",
+          "Strawberry",
+          "Pineapple",
+          "Lemon"
+        ],
+        "middle": [
+          "Jasmine",
+          "Orris Root",
+          "Rose",
+          "Red Berries",
+          "Pomegranate",
+          "Strawberry",
+          "Caramel",
+          "Fruity Notes"
+        ],
+        "base": [
+          "Amber",
+          "Sandalwood",
+          "Tonka Bean",
+          "Patchouli",
+          "Cedar",
+          "Vanilla",
+          "Chypre Notes",
+          "Salted Caramel",
+          "Strawberry Jam"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Astroberry-De-Gabor-Strawberries-in-Space-26785.html"
+    },
     {
       "id": "rabanne-phantom-rock-2026",
       "name": "Phantom Rock",
