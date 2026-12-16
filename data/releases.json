@@ -1,10 +1,203 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-15",
     "note": "Seeded with verified 2025–2026 releases. Weekly pipeline will prepend new entries automatically.",
-    "version": "5.3"
+    "version": "5.5"
   },
   "releases": [
+    {
+      "id": "house-of-brandt-grand-reserve-vanilla-2026",
+      "name": "Grand Reserve Vanilla",
+      "house": "House of Brandt",
+      "released": "2026-11",
+      "category": "U",
+      "family": "Gourmand Vanilla",
+      "notes": {
+        "top": [
+          "Jamaican Rum",
+          "Nutmeg",
+          "Milky Accord"
+        ],
+        "middle": [
+          "Madagascar Vanilla Planifolia",
+          "Orris Butter"
+        ],
+        "base": [
+          "Madagascar Vanilla Planifolia",
+          "Indian Sandalwood",
+          "Benzoin",
+          "Crystal Amber",
+          "White Musk"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/New-From-House-of-Brandt-GRAND-RESERVE-VANILLA-26856.html"
+    },
+    {
+      "id": "armaf-club-de-nuit-sillage-extrait-2026",
+      "name": "Club de Nuit Sillage Extrait",
+      "house": "Armaf",
+      "released": "2026",
+      "category": "U",
+      "family": "Citrus Woody Musk",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Lemon",
+          "Lime",
+          "Blackcurrant",
+          "Violet Leaf",
+          "Ginger"
+        ],
+        "middle": [
+          "Rose",
+          "Iris",
+          "Jasmine"
+        ],
+        "base": [
+          "Ambroxan",
+          "Musk",
+          "Sandalwood",
+          "Cedar"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/club-de-nuit-sillage-extrait-armaf/"
+    },
+    {
+      "id": "armaf-club-de-nuit-untold-extrait-2026",
+      "name": "Club de Nuit Untold Extrait",
+      "house": "Armaf",
+      "released": "2026",
+      "category": "U",
+      "family": "Amber Woody",
+      "notes": {
+        "top": [
+          "Saffron",
+          "Jasmine"
+        ],
+        "middle": [
+          "Amberwood",
+          "Ambergris"
+        ],
+        "base": [
+          "Fir Resin",
+          "Cedar"
+        ]
+      },
+      "source_url": "https://ifragranceofficial.com/perfumes/club-de-nuit-untold-extrait-armaf/"
+    },
+    {
+      "id": "carolina-herrera-good-girl-blush-delight-2026",
+      "name": "Good Girl Blush Delight",
+      "house": "Carolina Herrera",
+      "released": "2026",
+      "category": "F",
+      "family": "Floral Gourmand",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Strawberry",
+          "Pink Whipped Cream Accord"
+        ],
+        "middle": [
+          "Glazed Peony Accord",
+          "Rosyfolia",
+          "Ylang-Ylang"
+        ],
+        "base": [
+          "Vanilla Shake Accord",
+          "Vanilla",
+          "Musks"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/CAROLINA-HERRERA-Good-Girl-Blush-Delight-26817.html"
+    },
+    {
+      "id": "house-of-sillage-pure-faith-for-her-2026",
+      "name": "Pure Faith for Her",
+      "house": "House of Sillage",
+      "released": "2026",
+      "category": "F",
+      "family": "Fruity Chypre",
+      "notes": {
+        "top": [
+          "Lemon Oil",
+          "Bergamot Oil",
+          "Blackcurrant Buds",
+          "Rhubarb",
+          "Pineapple"
+        ],
+        "middle": [
+          "Geranium",
+          "Jasmine Sambac",
+          "Bulgarian Rose Oil"
+        ],
+        "base": [
+          "Musk",
+          "Benzoin",
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/HOUSE-OF-SILLAGE-Pure-Faith-Duo-26809.html"
+    },
+    {
+      "id": "house-of-sillage-pure-faith-for-him-2026",
+      "name": "Pure Faith for Him",
+      "house": "House of Sillage",
+      "released": "2026",
+      "category": "M",
+      "family": "Aromatic Woody",
+      "notes": {
+        "top": [
+          "Madagascar Black Pepper Oil",
+          "Pink Grapefruit Oil",
+          "Rhubarb Stalks"
+        ],
+        "middle": [
+          "Nutmeg",
+          "Tonka Bean",
+          "Galbanum"
+        ],
+        "base": [
+          "Vetiver Oil",
+          "Vetiver Grass",
+          "Ambertonic"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/HOUSE-OF-SILLAGE-Pure-Faith-Duo-26809.html"
+    },
+    {
+      "id": "wit-west-tango-liso-2026",
+      "name": "Tango Liso",
+      "house": "Wit & West",
+      "released": "2026",
+      "category": "U",
+      "family": "Floral Chypre",
+      "notes": {
+        "top": [
+          "Orange",
+          "Bergamot",
+          "Black Tea",
+          "Pink Peppercorn",
+          "Cinnamon"
+        ],
+        "middle": [
+          "Rose",
+          "Orange Blossom",
+          "Champaca",
+          "Frangipani",
+          "Yerba Maté"
+        ],
+        "base": [
+          "Orris Resinoid",
+          "Labdanum",
+          "Patchouli",
+          "Ambrette Seed",
+          "Oakmoss"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/New-Wit-West-TANGO-LISO-26812.html"
+    },
     {
       "id": "burberry-her-wisteria-2026",
       "name": "Her Wisteria",
