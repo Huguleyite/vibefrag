@@ -1,10 +1,90 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-18",
     "note": "Seeded with verified 2025–2026 releases. Weekly pipeline will prepend new entries automatically.",
-    "version": "5.5"
+    "version": "5.6"
   },
   "releases": [
+    {
+      "id": "oriflame-prima-vanilla-2026",
+      "name": "Prima Vanilla",
+      "house": "Oriflame",
+      "released": "2026-12",
+      "category": "U",
+      "family": "Gourmand Vanilla",
+      "notes": {
+        "top": [
+          "Almond",
+          "Lemon",
+          "Apple"
+        ],
+        "middle": [
+          "Jasmine",
+          "Rice Powder",
+          "Heliotrope"
+        ],
+        "base": [
+          "Bourbon Vanilla",
+          "Sandalwood",
+          "Vanillin",
+          "Ambrofix"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Oriflame-Has-Presented-the-Last-Niche-Scents-of-the-Year-in-Their-Top-Scents-Collection-26877.html"
+    },
+    {
+      "id": "oriflame-moon-mood-2026",
+      "name": "Moon Mood",
+      "house": "Oriflame",
+      "released": "2026-12",
+      "category": "U",
+      "family": "Aromatic Floral Musk",
+      "notes": {
+        "top": [
+          "Bay Leaf",
+          "Green Mandarin",
+          "Lavender"
+        ],
+        "middle": [
+          "Jasmine",
+          "Rose",
+          "Osmanthus"
+        ],
+        "base": [
+          "Musk",
+          "Sandalwood",
+          "Cedar"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Oriflame-Has-Presented-the-Last-Niche-Scents-of-the-Year-in-Their-Top-Scents-Collection-26877.html"
+    },
+    {
+      "id": "lussur-cv99-2026",
+      "name": "CV99",
+      "house": "Lussur",
+      "released": "2026",
+      "category": "U",
+      "family": "Gourmand Woody Spicy",
+      "notes": {
+        "top": [
+          "Balsamic Vinegar",
+          "Cherry",
+          "Citrus",
+          "Lactonic Note"
+        ],
+        "middle": [
+          "Pepper",
+          "Cinnamon",
+          "Clove"
+        ],
+        "base": [
+          "Woods",
+          "Smoky Woods",
+          "Caramel"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/CV99-Lussur-Spiced-Cherry-Wine-and-Balsamic-Vinegar-26874.html"
+    },
     {
       "id": "house-of-brandt-grand-reserve-vanilla-2026",
       "name": "Grand Reserve Vanilla",
