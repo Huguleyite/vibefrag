@@ -1,10 +1,518 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-25",
     "note": "Seeded with verified 2025–2026 releases. Weekly pipeline will prepend new entries automatically.",
-    "version": "5.6"
+    "version": "5.7"
   },
   "releases": [
+    {
+      "id": "rasasi-hawas-apex-2026",
+      "name": "Hawas Apex",
+      "house": "Rasasi",
+      "released": "2026-12",
+      "category": "U",
+      "family": "Citrus Mineral Amber Woody",
+      "notes": {
+        "top": [
+          "Grapefruit",
+          "Bergamot",
+          "Mineral Notes"
+        ],
+        "middle": [
+          "Ginger",
+          "Rose",
+          "Jasmine"
+        ],
+        "base": [
+          "Musk",
+          "Amber Woods"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Rasasi-Unveils-Three-More-Hawas-Fragrances-26890.html"
+    },
+    {
+      "id": "rasasi-hawas-apex-gt-2026",
+      "name": "Hawas Apex GT",
+      "house": "Rasasi",
+      "released": "2026-12",
+      "category": "U",
+      "family": "Fruity Aquatic Woody Leather",
+      "notes": {
+        "top": [
+          "Mango",
+          "Bergamot",
+          "Pink Pepper",
+          "Lemon",
+          "Pineapple",
+          "Blackcurrant"
+        ],
+        "middle": [
+          "Mango Blossom",
+          "Lavender",
+          "Watery Notes"
+        ],
+        "base": [
+          "Suede",
+          "Oud",
+          "Amber",
+          "Patchouli"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Rasasi-Unveils-Three-More-Hawas-Fragrances-26890.html"
+    },
+    {
+      "id": "rasasi-hawas-apex-hybrid-2026",
+      "name": "Hawas Apex Hybrid",
+      "house": "Rasasi",
+      "released": "2026-12",
+      "category": "U",
+      "family": "Aromatic Green Woody",
+      "notes": {
+        "top": [
+          "Mint",
+          "Lemon",
+          "Juniper Berries",
+          "Basil"
+        ],
+        "middle": [
+          "Jasmine",
+          "Rosemary",
+          "Blackcurrant",
+          "Lavender"
+        ],
+        "base": [
+          "Musk",
+          "Verbena",
+          "Dry Woods"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Rasasi-Unveils-Three-More-Hawas-Fragrances-26890.html"
+    },
+    {
+      "id": "osma-blanche-2026",
+      "name": "Blanche",
+      "house": "OSMA",
+      "released": "2026",
+      "category": "U",
+      "family": "Floral Amber Gourmand",
+      "notes": {
+        "top": [
+          "Lychee",
+          "Bergamot"
+        ],
+        "middle": [
+          "Damask Rose",
+          "Peony",
+          "Vanilla Orchid",
+          "Rose Superessence"
+        ],
+        "base": [
+          "Madagascar Vanilla",
+          "Tonka Bean",
+          "Amber Woods",
+          "Soft Musk",
+          "Patchouli",
+          "Lorenox",
+          "Orcanox",
+          "Sublimolide"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/OSMA-Blanche-A-New-Floral-Ambery-Creation-From-Saudi-Arabia-26932.html"
+    },
+    {
+      "id": "the-merchant-of-venice-eleonora-2026",
+      "name": "Fortuny Eleonora",
+      "house": "The Merchant of Venice",
+      "released": "2026",
+      "category": "U",
+      "family": "Floral Lactonic Leather",
+      "notes": {
+        "top": [
+          "Almond Milk",
+          "Pear",
+          "Yellow Mandarin"
+        ],
+        "middle": [
+          "Jasmine Sambac",
+          "Suede",
+          "Violet",
+          "White Flowers"
+        ],
+        "base": [
+          "Benzoin",
+          "Cedarwood",
+          "Musk"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/THE-MERCHANT-OF-VENICE-Fortuny-Collection-Eleonora-Isadora-and-Henriette-26939.html"
+    },
+    {
+      "id": "the-merchant-of-venice-isadora-2026",
+      "name": "Fortuny Isadora",
+      "house": "The Merchant of Venice",
+      "released": "2026",
+      "category": "U",
+      "family": "Spicy Woody Amber",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Nutmeg",
+          "Pink Pepper"
+        ],
+        "middle": [
+          "Geranium",
+          "Rosyfolia",
+          "Sandalwood"
+        ],
+        "base": [
+          "Akigalawood",
+          "Cistus",
+          "Vanilla"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/THE-MERCHANT-OF-VENICE-Fortuny-Collection-Eleonora-Isadora-and-Henriette-26939.html"
+    },
+    {
+      "id": "the-merchant-of-venice-henriette-2026",
+      "name": "Fortuny Henriette",
+      "house": "The Merchant of Venice",
+      "released": "2026",
+      "category": "U",
+      "family": "Resinous Amber Oud",
+      "notes": {
+        "top": [
+          "Elemi",
+          "Frankincense",
+          "Saffron"
+        ],
+        "middle": [
+          "Cedarwood",
+          "Jasmine",
+          "Osmanthus"
+        ],
+        "base": [
+          "Ambrofix",
+          "Oud Accord",
+          "Vanilla"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/THE-MERCHANT-OF-VENICE-Fortuny-Collection-Eleonora-Isadora-and-Henriette-26939.html"
+    },
+    {
+      "id": "kintsugi-arcanum-2026",
+      "name": "Arcanum",
+      "house": "Kintsugi Perfumes",
+      "released": "2026",
+      "category": "U",
+      "family": "Aromatic Green Gourmand",
+      "notes": {
+        "top": [
+          "Galbanum",
+          "Cocoa",
+          "Lavender",
+          "Fig",
+          "Cardamom",
+          "Juniper"
+        ],
+        "middle": [
+          "Neroli",
+          "Jasmine Sambac",
+          "Petitgrain"
+        ],
+        "base": [
+          "Hay",
+          "Tonka Bean",
+          "Mate",
+          "Vetiver",
+          "Cedar"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Arcanum-Kintsugi-Perfumes-26927.html"
+    },
+    {
+      "id": "memo-paris-odeon-sunset-2026",
+      "name": "Odéon Sunset",
+      "house": "Memo Paris",
+      "released": "2026",
+      "category": "U",
+      "family": "Gourmand Rose Amber",
+      "notes": {
+        "top": [
+          "Candy Apple",
+          "Rose",
+          "Hazelnut"
+        ],
+        "middle": [
+          "Caramel",
+          "Rose",
+          "Patchouli"
+        ],
+        "base": [
+          "Sandalwood",
+          "Tonka Bean",
+          "Amberwood"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Two-Exclusives-Launched-by-Memo-Paris-26907.html"
+    },
+    {
+      "id": "nbdy-altier-ego-2026",
+      "name": "Altiér Ego",
+      "house": "NBDY",
+      "released": "2026",
+      "category": "U",
+      "family": "Fresh Leather Gourmand",
+      "notes": {
+        "top": [
+          "Grapefruit",
+          "Lemon",
+          "Bergamot",
+          "Ginger"
+        ],
+        "middle": [
+          "Leather",
+          "Icing Sugar",
+          "Rhubarb"
+        ],
+        "base": [
+          "Amber Crystals",
+          "Musk",
+          "Patchouli"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/NBDY-Volume-II-Symphony-of-Notes-by-Christian-Provenzano-26889.html"
+    },
+    {
+      "id": "nbdy-atlas-dore-2026",
+      "name": "Atlas Doré",
+      "house": "NBDY",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Aromatic Woody",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Pineapple",
+          "Basil",
+          "Cardamom"
+        ],
+        "middle": [
+          "Jasmine",
+          "Neroli",
+          "Cypress",
+          "Elemi"
+        ],
+        "base": [
+          "Patchouli",
+          "Vetiver",
+          "Cedarwood",
+          "Moss",
+          "Amber"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/NBDY-Volume-II-Symphony-of-Notes-by-Christian-Provenzano-26889.html"
+    },
+    {
+      "id": "nbdy-amore-fati-2026",
+      "name": "Amoré Fati",
+      "house": "NBDY",
+      "released": "2026",
+      "category": "U",
+      "family": "Floral Amber Gourmand",
+      "notes": {
+        "top": [
+          "Rose",
+          "Saffron",
+          "Bitter Almond",
+          "Hazelnut"
+        ],
+        "middle": [
+          "Jasmine",
+          "Osmanthus",
+          "Peony"
+        ],
+        "base": [
+          "Amber",
+          "Vanilla",
+          "Olibanum",
+          "Sandalwood",
+          "Musk"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/NBDY-Volume-II-Symphony-of-Notes-by-Christian-Provenzano-26889.html"
+    },
+    {
+      "id": "nbdy-dahlea-regia-2026",
+      "name": "Dahléa Regia",
+      "house": "NBDY",
+      "released": "2026",
+      "category": "U",
+      "family": "White Floral Powdery Woody",
+      "notes": {
+        "top": [
+          "Jasmine",
+          "Orange Blossom"
+        ],
+        "middle": [
+          "Heliotrope",
+          "Neroli",
+          "Clove"
+        ],
+        "base": [
+          "Vetiver",
+          "Cedarwood",
+          "Amber",
+          "Vanilla"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/NBDY-Volume-II-Symphony-of-Notes-by-Christian-Provenzano-26889.html"
+    },
+    {
+      "id": "moire-amor-lacteo-2026",
+      "name": "Amor Lácteo",
+      "house": "Moiré",
+      "released": "2026",
+      "category": "U",
+      "family": "Lactonic Fruity Gourmand",
+      "notes": {
+        "top": [
+          "Blood Orange",
+          "Peach"
+        ],
+        "middle": [
+          "Milky Notes",
+          "Creamy Notes",
+          "Apricot"
+        ],
+        "base": [
+          "Vanilla",
+          "Toffee"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/MOIRE-PARFUMS-Tailored-Perfumes-Introduces-Its-First-Proprietary-Fragrance-Brand-26885.html"
+    },
+    {
+      "id": "moire-bake-my-cherry-2026",
+      "name": "Bake My Cherry",
+      "house": "Moiré",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Gourmand",
+      "notes": {
+        "top": [
+          "Cherry",
+          "Pear"
+        ],
+        "middle": [
+          "Peony",
+          "Maltol"
+        ],
+        "base": [
+          "Vanilla",
+          "Akigalawood"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/MOIRE-PARFUMS-Tailored-Perfumes-Introduces-Its-First-Proprietary-Fragrance-Brand-26885.html"
+    },
+    {
+      "id": "moire-candynude-2026",
+      "name": "Candynude",
+      "house": "Moiré",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Gourmand",
+      "notes": {
+        "top": [
+          "Apple",
+          "Lemon",
+          "Strawberry"
+        ],
+        "middle": [
+          "Raspberry",
+          "Marshmallow",
+          "Orange Blossom"
+        ],
+        "base": [
+          "Musk",
+          "Sugar",
+          "Praline"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/MOIRE-PARFUMS-Tailored-Perfumes-Introduces-Its-First-Proprietary-Fragrance-Brand-26885.html"
+    },
+    {
+      "id": "moire-cherry-on-top-2026",
+      "name": "Cherry on Top",
+      "house": "Moiré",
+      "released": "2026",
+      "category": "U",
+      "family": "Fruity Floral Gourmand",
+      "notes": {
+        "top": [
+          "Cherry",
+          "Freesia"
+        ],
+        "middle": [
+          "Maltol",
+          "Orange Blossom"
+        ],
+        "base": [
+          "Evernyl",
+          "Vanilla"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/MOIRE-PARFUMS-Tailored-Perfumes-Introduces-Its-First-Proprietary-Fragrance-Brand-26885.html"
+    },
+    {
+      "id": "moire-lemonude-2026",
+      "name": "Lemonude",
+      "house": "Moiré",
+      "released": "2026",
+      "category": "U",
+      "family": "Citrus Gourmand",
+      "notes": {
+        "top": [
+          "Candied Lemon",
+          "Orange Zest",
+          "Coconut"
+        ],
+        "middle": [
+          "Orange Blossom",
+          "Apricot",
+          "Cream Accord"
+        ],
+        "base": [
+          "Vanilla",
+          "Rum",
+          "White Musk"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/MOIRE-PARFUMS-Tailored-Perfumes-Introduces-Its-First-Proprietary-Fragrance-Brand-26885.html"
+    },
+    {
+      "id": "moire-lickorice-2026",
+      "name": "Lickorice",
+      "house": "Moiré",
+      "released": "2026",
+      "category": "U",
+      "family": "Leather Fruity Oud",
+      "notes": {
+        "top": [
+          "Red Fruits",
+          "Pink Pepper",
+          "Sour Cherry"
+        ],
+        "middle": [
+          "Leather",
+          "Saffron"
+        ],
+        "base": [
+          "Oud",
+          "Cashmeran"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/MOIRE-PARFUMS-Tailored-Perfumes-Introduces-Its-First-Proprietary-Fragrance-Brand-26885.html"
+    },
     {
       "id": "oriflame-prima-vanilla-2026",
       "name": "Prima Vanilla",
