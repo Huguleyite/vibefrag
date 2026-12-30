@@ -1,10 +1,33 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-29",
     "note": "Seeded with verified 2025–2026 releases. Weekly pipeline will prepend new entries automatically.",
-    "version": "5.7"
+    "version": "5.8"
   },
   "releases": [
+    {
+      "id": "parise-royal-nocteria-2026",
+      "name": "Nocteria",
+      "house": "Parisé Royàl",
+      "released": "2026",
+      "category": "U",
+      "family": "Boozy Gourmand Amber",
+      "notes": {
+        "top": [
+          "Whiskey"
+        ],
+        "middle": [
+          "Brown Sugar",
+          "Tonka Bean",
+          "Cinnamon"
+        ],
+        "base": [
+          "Vanilla",
+          "Amber"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Nocteria-by-Parise-Royal-26946.html"
+    },
     {
       "id": "rasasi-hawas-apex-2026",
       "name": "Hawas Apex",
