@@ -1,10 +1,150 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2027-01-01",
     "note": "Seeded with verified 2025–2026 releases. Weekly pipeline will prepend new entries automatically.",
-    "version": "5.8"
+    "version": "5.9"
   },
   "releases": [
+    {
+      "id": "mauboussin-vanilla-queen-2026",
+      "name": "Vanilla Queen",
+      "house": "Mauboussin",
+      "released": "2026",
+      "category": "F",
+      "family": "Gourmand Vanilla",
+      "notes": {
+        "top": [
+          "Pink Pepper",
+          "Cardamom",
+          "Freesia"
+        ],
+        "middle": [
+          "Cinnamon",
+          "Jasmine",
+          "Almond Milk"
+        ],
+        "base": [
+          "Cedarwood",
+          "Madagascar Vanilla",
+          "Chocolate"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Mauboussin-Vanilla-Queen-Celebrating-20-Years-of-Fragrant-Creations-26979.html"
+    },
+    {
+      "id": "day-three-thorn-and-throne-2026",
+      "name": "Thorn and Throne",
+      "house": "Day Three",
+      "released": "2026-12",
+      "category": "U",
+      "family": "Boozy Fruity Resinous",
+      "notes": {
+        "top": [
+          "Peach",
+          "Blackberry"
+        ],
+        "middle": [
+          "Rose",
+          "Olibanum",
+          "Cognac"
+        ],
+        "base": [
+          "Labdanum",
+          "Myrrh",
+          "Salted Caramel"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/New-from-Day-Three-THORN-AND-THRONE-26975.html"
+    },
+    {
+      "id": "xerjoff-ubelia-2026",
+      "name": "Ubelia",
+      "house": "Xerjoff",
+      "released": "2026",
+      "category": "U",
+      "family": "Floral Woody Gourmand",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Ginger",
+          "Pomarose",
+          "Pink Pepper"
+        ],
+        "middle": [
+          "Ube",
+          "Milk",
+          "Peony",
+          "Mahonial",
+          "Orris Butter"
+        ],
+        "base": [
+          "Madagascar Vanilla",
+          "Musk",
+          "Virginia Cedar"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Xerjoff-s-Ubelia-Will-Set-The-Ube-Trend-To-Come-26969.html"
+    },
+    {
+      "id": "spoturno-1917-2026",
+      "name": "Spoturno 1917",
+      "house": "Spoturno",
+      "released": "2026-12",
+      "category": "U",
+      "family": "Fruity Spicy Chypre",
+      "notes": {
+        "top": [
+          "Lemon",
+          "Black Currant",
+          "Mandarin",
+          "Clove"
+        ],
+        "middle": [
+          "Jasmine",
+          "Ylang-Ylang",
+          "Oakmoss",
+          "Rose",
+          "Patchouli",
+          "Sandalwood",
+          "Vetiver"
+        ],
+        "base": [
+          "Myrrh",
+          "Labdanum",
+          "Cacao",
+          "Vanilla",
+          "Musk"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/Between-Past-and-Modernity-Spoturno-1917-Reconnects-with-the-Origins-of-Chypre-26977.html"
+    },
+    {
+      "id": "french-avenue-les-extraits-absolus-unknown-2026",
+      "name": "Les Extraits Absolus Unknown",
+      "house": "French Avenue",
+      "released": "2026",
+      "category": "U",
+      "family": "Spicy Woody Amber",
+      "notes": {
+        "top": [
+          "Cardamom",
+          "Pepper",
+          "Saffron"
+        ],
+        "middle": [
+          "Rose",
+          "Cedarwood"
+        ],
+        "base": [
+          "Benzoin",
+          "Labdanum",
+          "Vanilla",
+          "Cistus Incanus",
+          "Burnt Sugar"
+        ]
+      },
+      "source_url": "https://www.fragrantica.com/news/New-Fragrances-for-New-Year-s-Eve-26982.html"
+    },
     {
       "id": "parise-royal-nocteria-2026",
       "name": "Nocteria",
